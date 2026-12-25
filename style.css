@@ -1,0 +1,173 @@
+
+:root {
+    --orange: #e85b25;
+    --dark: #171717;
+    --white: #dfdada;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--dark);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #160e0e;
+    z-index: 10;
+}
+
+header h2 {
+    color: var(--orange);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.main {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(12, 8, 8, 0.6),rgba(14, 7, 7, 0.6)), url("pc.jpg") center/cover;
+    animation: show 1s;
+}
+
+.main h1 {
+    font-size: 80px;
+}
+
+.main p {
+    margin: 15px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #ff7841;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+section p {
+    margin: 10px;
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+   
+}
+
+.photos img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.3s;
+   border: 12px solid #000000;
+   border-radius: 10px;
+}
+
+.photos img:hover {
+    transform: scale(1.05);
+   
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cards div {
+    background: #292929;
+    padding: 35px;
+    border-bottom: 3px solid var(--orange);
+}
+
+.cards div:hover {
+    background: #3b3737;
+}
+
+footer {
+    background: #111010;
+    padding: 25px;
+    text-align: center;
+}
+
+.up {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: var(--orange);
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main h1 {
+        font-size: 65px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
