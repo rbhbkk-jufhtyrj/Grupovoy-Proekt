@@ -173,7 +173,9 @@ footer {
     padding: 12px;
     text-decoration: none;
 }
-
+.imggame{
+    width: 300px;
+}
 @keyframes show {
     from {
         opacity: 0;
