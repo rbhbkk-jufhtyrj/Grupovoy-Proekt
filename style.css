@@ -96,7 +96,7 @@ nav a:hover {
 .btn {
     padding: 12px 25px;
     background: var(--orange);
-    color: white;
+    color: rgb(0, 0, 0);
     text-decoration: none;
 }
 
@@ -169,7 +169,7 @@ footer {
     right: 20px;
     bottom: 20px;
     background: var(--orange);
-    color: white;
+    color: rgb(0, 0, 0);
     padding: 12px;
     text-decoration: none;
 }
